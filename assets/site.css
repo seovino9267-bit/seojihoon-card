@@ -708,3 +708,8 @@ a.t-card:hover em { transform: translateX(3px); }
   .menu .sheet a.tel svg { width: 18px; height: 18px; }
 }
 .s-video figcaption { text-align: center; }
+
+/* 11/30 머리줄 — 행정사님 「두 개 정렬이 안 맞는 것 같아」: 오른쪽 전화도 왼쪽 이름처럼 «큰 글씨 위 · 작은 글씨 아래», 크기도 같게(두 줄 높이가 맞음) */
+.top .call > span:last-child { display: flex; flex-direction: column-reverse; }
+.top .call b { font-size: 1.18rem; line-height: 1.2; }
+.top .call small { font-size: .78rem; margin-top: 1px; line-height: 1.6; }
