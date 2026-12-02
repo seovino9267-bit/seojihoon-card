@@ -8,7 +8,8 @@ User-agent: Yeti
 Disallow: /map/
 Disallow: /zones/
 Disallow: /steps/
-Disallow: /yangsung/
+Disallow: /yangsung/$
+Disallow: /yangsung/index.html
 Disallow: /biz-action/
 Disallow: /biz-cert/
 Disallow: /biz/cert/$
