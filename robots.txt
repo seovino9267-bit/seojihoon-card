@@ -31,6 +31,13 @@ Disallow: /bosang/gimpo-ara/
 Disallow: /bosang/jeungsan4/
 Disallow: /bosang/gajaeul9/
 Disallow: /bosang/seongbuk-3-38/
+# 12/5 새 지구 첫 쪽(블로그 글 목록형) — 공개 글이 생겨 쪽이 만들어지면 그대로 막힌다
+Disallow: /bosang/sanggye2/
+Disallow: /bosang/dodang1-1/
+Disallow: /bosang/osan-segyo3/
+Disallow: /bosang/namguro/
+Disallow: /bosang/guwol2/
+Disallow: /bosang/noryangjin4/
 Allow: /
 
 User-agent: *
