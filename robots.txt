@@ -26,7 +26,8 @@ Disallow: /bosang/hannam4/$
 Disallow: /bosang/hannam4/index.html
 Disallow: /bosang/bugae5/$
 Disallow: /bosang/bugae5/index.html
-Disallow: /bosang/seoripul/
+Disallow: /bosang/seoripul/$
+Disallow: /bosang/seoripul/index.html
 Disallow: /bosang/gimpo-ara/
 Disallow: /bosang/jeungsan4/
 Disallow: /bosang/gajaeul9/
